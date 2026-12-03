@@ -162,11 +162,11 @@ http://103.100.169.52:80/27C1868D65A9663/A1644809A862713/130807
 #EXTINF:-1 tvg-id="France.5.fr" tvg-logo="https://mchoumi.github.io/LOGOs/France5.png" group-title="France",FRANCE 5 
 http://103.100.169.52:80/27C1868D65A9663/A1644809A862713/131044
 #EXTINF:-1 tvg-id="TV5 Style" tvg-logo="https://mchoumi.github.io/LOGOs/Style.png" group-title="France",TV5 Style HD
-http://103.175.129.86:80/live/2JT312ZUWRKQSEZ/VawOAGeucN/106630.ts
+http://fred-xtream.com:80/live/7048F55657815D3/7C529CD00404AC1/311411.ts
 #EXTINF:-1 tvg-id="TV5 Style" tvg-logo="https://mchoumi.github.io/LOGOs/Style.png" group-title="France",TV5 Style HD
 http://103.100.169.52:80/27C1868D65A9663/A1644809A862713/118334
 #EXTINF:-1 tvg-id="TV5 Style" tvg-logo="https://mchoumi.github.io/LOGOs/Style.png" group-title="France",TV5 Style 
-http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:F5:CD:49&stream=900666&extension=ts&play_token=ipHpqZanjK 
+http://prime8k.co:80/live/52e4c1a1d2a9/b310183aeb/412820.ts 
 #EXTINF:-1 tvg-id="TV5 Chefs" tvg-logo="https://mchoumi.github.io/LOGOs/TV5 Voyage.png" group-title="France",TV5 Chefs 
 https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 #EXTINF:-1 tvg-id="TV5 Voyage" tvg-logo="https://mchoumi.github.io/LOGOs/TV5 Voyage.png" group-title="France",TV5 Voyage
