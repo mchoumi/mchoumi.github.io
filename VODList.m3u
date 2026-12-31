@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-type="movie" tvg-id="" tvg-name="Iron Man 2" group-title="ACTION",Iron Man 2
+http://prime8k.co:80/movie/52e4c1a1d2a9/b310183aeb/346108.mkv
+#EXTINF:-1 tvg-type="movie" tvg-id="" tvg-name="PIRATES OF THE CARIBBEAN: THE CURSE OF THE BLACK PEARL" group-title="ACTION",PIRATES OF THE CARIBBEAN 1
+http://prime8k.co:80/movie/52e4c1a1d2a9/b310183aeb/1268493.mkv
+#EXTINF:-1 tvg-type="movie" tvg-id="" tvg-name="PIRATES OF THE CARIBBEAN: AT WORLD'S END" group-title="ACTION",PIRATES OF THE CARIBBEAN 2
+http://prime8k.co:80/movie/52e4c1a1d2a9/b310183aeb/344915.mkv
+#EXTINF:-1 tvg-type="movie" tvg-id="" tvg-name="PIRATES OF THE CARIBBEAN: ON STRANGER TIDES" group-title="ACTION",PIRATES OF THE CARIBBEAN 3
+http://prime8k.co:80/movie/52e4c1a1d2a9/b310183aeb/344916.mkv
 #EXTINF:-1 tvg-type="movie" tvg-id="" tvg-name="HOW TO TRAIN YOUR DRAGON (2025)" group-title="FAMILY",HOW TO TRAIN YOUR DRAGON (2025)
 http://prime8k.co:80/movie/52e4c1a1d2a9/b310183aeb/1596789.mkv
 #EXTINF:-1 tvg-type="movie" tvg-id="" tvg-name="Uncharted" group-title="ACTION",Uncharted
